@@ -42719,7 +42719,7 @@
       "name": "Streak-stats Widget",
       "position": {
         "x": 0,
-        "y": 834
+        "y": 818
       },
       "size": {
         "width": 416,
@@ -42760,7 +42760,7 @@
       "name": "Contribution-snake Widget",
       "position": {
         "x": 0,
-        "y": 1162
+        "y": 1124
       },
       "size": {
         "width": 800,
@@ -42781,8 +42781,8 @@
       "widgetId": "readme-quotes",
       "name": "Readme-quotes Widget",
       "position": {
-        "x": 16,
-        "y": 1370
+        "x": 10,
+        "y": 1332
       },
       "size": {
         "width": 780,
@@ -42799,7 +42799,7 @@
       "name": "Divider Widget (Cópia) (Cópia) (Cópia)",
       "position": {
         "x": 0,
-        "y": 1146
+        "y": 1094
       },
       "size": {
         "width": 800,
@@ -42811,24 +42811,20 @@
       "zIndex": 13
     },
     {
-      "instanceId": "widget_2ce8501f-2fcd-403b-967c-a1cb710bcbb7",
-      "widgetId": "premium-ascii-insights",
-      "name": "Premium-ascii-insights Widget",
+      "instanceId": "widget_031a67e2-eb92-485c-8d17-e45bdf2d03b9",
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
       "position": {
         "x": 400,
-        "y": 838
+        "y": 862
       },
       "size": {
-        "width": 400,
-        "height": 280
+        "width": 390,
+        "height": 210
       },
       "config": {
-        "lockAspectRatio": true,
-        "transparentBackground": true,
-        "backgroundColor": "transparent",
-        "accentColor": "#3fb950",
-        "secondaryColor": "#39c5cf",
-        "borderColor": "#30363d"
+        "hideBorder": true,
+        "showTitle": false
       },
       "locked": false,
       "visible": true,
@@ -42850,7 +42846,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797095309338_0k6rf",
-    "updatedAt": "2026-12-12T17:08:33.816Z"
+    "revision": "rev_1797095566151_otx5n",
+    "updatedAt": "2026-12-12T17:12:50.805Z"
   }
 }
