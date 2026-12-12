@@ -231,7 +231,7 @@
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#30363d">─</tspan><tspan fill="#c5ff4a"> Harsh-Dhandhukiya@github </tspan><tspan fill="#30363d">────────────────────────────────</tspan></text>
 <text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">......................</tspan><tspan fill="#f0f6fc"> 2 years, 6 months, 25 days</tspan></text>
-<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#f0f6fc"> Gandhinagar, Gujarat(State), INDIA</tspan></text>
+<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">.........................................</tspan><tspan fill="#f0f6fc"> India</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#f0f6fc"> C++, HTML, TypeScript, Java, C</tspan></text>
 <text x="12" y="92" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Joined: </tspan><tspan fill="#484f58">........................................</tspan><tspan fill="#f0f6fc"> May 2024</tspan></text>
 <text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#30363d">─</tspan><tspan fill="#c5ff4a"> Contact </tspan><tspan fill="#30363d">─────────────────────────────────────────────────</tspan></text>
@@ -582,7 +582,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -590,7 +590,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">0%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">0%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">0%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">0%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-1">
@@ -600,7 +600,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -608,7 +608,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">1%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">2%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">2%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">1%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-2">
@@ -618,7 +618,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -626,7 +626,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">3%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">5%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">4%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">2%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-3">
@@ -636,7 +636,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -644,7 +644,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">4%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">7%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">6%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">3%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-4">
@@ -654,7 +654,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -662,7 +662,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">5%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">9%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">8%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">4%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-5">
@@ -672,7 +672,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -680,7 +680,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">7%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">12%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">10%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">5%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-6">
@@ -690,7 +690,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -698,7 +698,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">8%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">14%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">12%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">6%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-7">
@@ -708,7 +708,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -716,7 +716,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">9%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">16%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">14%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">7%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-8">
@@ -726,7 +726,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -734,7 +734,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">11%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">19%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">16%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">8%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-9">
@@ -744,7 +744,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -752,7 +752,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">12%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">21%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">18%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">9%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-10">
@@ -762,7 +762,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -770,7 +770,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">13%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">23%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">20%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">10%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-11">
@@ -780,7 +780,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -788,7 +788,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">15%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">26%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">22%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">11%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-12">
@@ -798,7 +798,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -806,7 +806,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">16%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">28%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">24%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">12%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-13">
@@ -816,7 +816,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -824,7 +824,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">17%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">30%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">26%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">13%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-14">
@@ -834,7 +834,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -842,7 +842,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">19%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">33%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">28%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">14%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-15">
@@ -852,7 +852,7 @@
     <text x="20" y="75"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">KEY INSIGHTS</tspan>                                  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="92"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">▸</tspan> <tspan fill="#e5e5e5" font-weight="bold">Night Owl Developer Schedule</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Tuesdays</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">#</tspan> <tspan fill="#e5e5e5" font-weight="bold">Core Technology: C++</tspan>                        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Dominates the public open-source codebase</tspan>   <tspan fill="#30363d">│</tspan></text>
@@ -860,7 +860,7 @@
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#3fb950">20%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#3fb950">35%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#3fb950">30%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#3fb950">15%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>         <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Tuesday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">October</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
 
